@@ -1,0 +1,26 @@
+[
+    {
+        "id": "9a6e7fef-21f1-434d-9488-41b1aa609cc7",
+        "todo": "English lesson",
+        "time": "11:00",
+        "duration_of_work": "1 hour"
+    },
+    {
+        "id": "2d1fb13b-e3b5-48e6-80ab-30770f0e7a46",
+        "todo": "Breakfast",
+        "time": "08:30",
+        "duration_of_work": "20 minutes"
+    },
+    {
+        "id": "90116efa-389f-4809-b683-286ec58eb84f",
+        "todo": "coding practice",
+        "time": "12:00",
+        "duration_of_work": "3 hours"
+    },
+    {
+        "id": "a5cee807-f3d5-4bf4-9e78-63cead5a901d",
+        "todo": "gym workout",
+        "time": "07:00",
+        "duration_of_work": "2 hours"
+    }
+]
